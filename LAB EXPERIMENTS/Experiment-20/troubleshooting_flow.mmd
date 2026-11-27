@@ -1,0 +1,11 @@
+flowchart TD
+ A([Start]) --> B{Can nodes detect each other?}
+ B -- No --> C[Check power, range, channel and interface]
+ C --> B
+ B -- Yes --> D{Is a route available?}
+ D -- No --> E[Check neighbor discovery and routing protocol]
+ E --> D
+ D -- Yes --> F{Are packets delivered?}
+ F -- No --> G[Check interference, congestion and packet errors]
+ G --> F
+ F -- Yes --> H([Connection working])

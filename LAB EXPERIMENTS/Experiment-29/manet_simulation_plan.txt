@@ -1,0 +1,9 @@
+NS-3 MANET experiment configuration checklist
+1. Create mobile nodes and install Wi-Fi devices.
+2. Configure an ad hoc Wi-Fi MAC and an appropriate propagation model.
+3. Install an ad hoc routing protocol such as AODV.
+4. Assign IPv4 addresses.
+5. Configure mobility and application traffic.
+6. Enable packet tracing and run the simulation.
+7. Extract packet delivery ratio, throughput and end-to-end delay.
+Attach your NS-3 .cc file and actual trace/output after running.

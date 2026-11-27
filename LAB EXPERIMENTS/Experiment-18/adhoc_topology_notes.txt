@@ -1,0 +1,7 @@
+Example topology plan for an ad hoc simulation
+Nodes: n0, n1, n2, n3
+Mode: ad hoc wireless
+Routing: AODV
+Traffic: UDP echo from n0 to n3
+Record: packet delivery, delay, throughput, route discovery
+Use this plan to configure NS-3 or another simulator; attach the actual simulation script and output after running it.

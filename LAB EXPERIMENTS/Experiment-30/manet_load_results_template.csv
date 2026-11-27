@@ -1,0 +1,4 @@
+offered_load_kbps,pdr_percent,throughput_kbps,delay_ms
+100,98,95,18
+200,94,185,24
+300,88,260,39

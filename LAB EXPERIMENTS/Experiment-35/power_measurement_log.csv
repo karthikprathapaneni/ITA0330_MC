@@ -1,0 +1,5 @@
+Task,Duration_min,Battery_start_percent,Battery_end_percent,Notes
+Idle,10,,,
+Browsing,10,,,
+Video playback,10,,,
+Network transfer,10,,,

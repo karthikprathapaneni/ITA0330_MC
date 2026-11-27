@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected Result,Actual Result,Status
+TC01,Wi-Fi disconnects,Connection-lost alert is shown,,
+TC02,Wi-Fi reconnects,Recovery alert or status is shown,,
+TC03,Signal becomes weak,Weak-signal warning is shown,,
+TC04,Repeated disconnect events,Alerts are throttled to avoid spam,,
+TC05,Notification permission denied,App shows an in-app warning,,
+TC06,Connection remains stable,No false alert is generated,,
